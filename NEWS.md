@@ -18,18 +18,32 @@
 
 2月7日，哔哩哔哩番剧运营团队公告称，因“技术原因”，《无职转生》大陆版的第五集暂时无法更新（播出），前四集也暂时下架。
 
+<details><summary>下架</summary>
+
 ![xiajia](https://github.com/gensokyoindustry/NEWS/blob/main/%E4%B8%8B%E6%9E%B6.jpeg)
+
+</details>
 
 2月?日，原神拜年纪移除LexBurner
 
 2月8日，哔哩哔哩弹幕网发布了对UP主LexBurner违规以及违约行为的封号公告
 
+<details><summary>封号</summary>
+
 ![ban](https://github.com/gensokyoindustry/NEWS/blob/main/%E5%B0%81%E5%8F%B7.png)
+
+</details>
 
 2月9日，部分用户开始向一些在哔哩哔哩投放广告的品牌进行投诉，要求其终止与B站的合作。
 
 2月9日，
 lexburner.rip 存在
+
+<details><summary>较早的截图</summary>
+
+![setup](https://github.com/gensokyoindustry/NEWS/blob/main/LexBurner.rip-%E7%BD%91%E7%AB%99%E5%BB%BA%E7%AB%8B.jpg)
+
+</details>
 
 2021-02-09 09:13 反二次元吧[宣布完胜](https://tieba.baidu.com/p/7222817444)
 
@@ -37,11 +51,21 @@ lexburner.rip 存在
 
 2月10日 09:27:05 lexburner.rip 放出公告
 
-> 女👊人士大可继续攻击&举报本站
+<details><summary>女权来举报</summary>
 
-2月10日 15:44:14  lexburner.rip 关停，
+![jubao](https://github.com/gensokyoindustry/NEWS/blob/main/LexBurner.rip-%E5%A5%B3%E6%9D%83%E5%BF%AB%E6%9D%A5%E4%B8%BE%E6%8A%A5.png)
 
-> 来自女👊人士送上的 114514 个举报，站点已被主机商关停
+</details>
+
+2月10日 15:44:14  lexburner.rip 关停，<sup> [存档](http://web.archive.org/web/20210210154414/https://lexburner.rip/) </sup>
+
+
+<details><summary>关停</summary>
+
+![关闭](https://github.com/gensokyoindustry/NEWS/blob/main/lexburner.rip%E5%85%B3%E9%97%AD.jpg)
+
+</details>
+
 
 10日，多家企业宣布，即日起，将终止与B站的所有合作
 拜年纪赞助商仅剩 招商银行
