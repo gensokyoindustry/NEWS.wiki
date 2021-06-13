@@ -83,7 +83,9 @@
 
 
 
-2月11日 ， LetITFly News 转发了 博文 [227 之后是 210：他们依然没有改变](https://log.ctlee61.com/2021/02/227-210.html)
+2月11日 ， LetITFly News 转发了 博文 [227 之后是 210：他们依然没有改变](https://log.ctlee61.com/2021/02/227-210.html) ，后本文被 @xiaozhan-sb 转载
+
+*本文对于误会的传播有显著影响*
 
 # 各种争议
 
