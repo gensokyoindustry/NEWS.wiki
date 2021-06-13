@@ -102,3 +102,18 @@ lexburner.rip 存在
 但是微博女权斗士“仙子飞升失败bot”发[微博](http://weibointl.api.weibo.com/share/202284394.html?weibo_id=4602250049880229)辟谣，表示女权博主近期并未关注此事，实属lex黑粉自己举报无职转生后甩锅.
 
 另外，有一段[录像](https://github.com/gensokyoindustry/NEWS/blob/main/%E6%97%A0%E8%81%8C%E8%BD%AC%E7%94%9F%E7%B2%89%E4%B8%9D%E4%B8%BE%E6%8A%A5%E6%97%A0%E8%81%8C%E8%BD%AC%E7%94%9F.mp4) 也显示了 lex黑粉对无职转生的举报
+
+
+# 最后赢家或将是反二次元吧与v吧
+
+在LexBurner被封号后，有多个图片曝光反二次元吧与v吧吧友参与策划了举报行动。
+
+<details><summary>多图预警</summary>
+
+![](https://github.com/gensokyoindustry/NEWS/blob/main/v%E5%90%A71.png)
+![](https://github.com/gensokyoindustry/NEWS/blob/main/v%E5%90%A72.png)
+![](https://github.com/gensokyoindustry/NEWS/blob/main/%E5%8F%8D%E4%BA%8C%E6%AC%A1%E5%85%83%E5%90%A71.png)
+![](https://github.com/gensokyoindustry/NEWS/blob/main/%E5%8F%8D%E4%BA%8C%E6%AC%A1%E5%85%83%E5%90%A72.png)
+![](https://github.com/gensokyoindustry/NEWS/blob/main/%E5%8F%8D%E4%BA%8C%E6%AC%A1%E5%85%83%E5%90%A73.png)
+
+</details>
