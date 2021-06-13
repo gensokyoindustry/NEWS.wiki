@@ -18,9 +18,13 @@
 
 2月7日，哔哩哔哩番剧运营团队公告称，因“技术原因”，《无职转生》大陆版的第五集暂时无法更新（播出），前四集也暂时下架。
 
+![xiajia](https://github.com/gensokyoindustry/NEWS/blob/main/%E4%B8%8B%E6%9E%B6.jpeg)
+
 2月?日，原神拜年纪移除LexBurner
 
 2月8日，哔哩哔哩弹幕网发布了对UP主LexBurner违规以及违约行为的封号公告
+
+![ban](https://github.com/gensokyoindustry/NEWS/blob/main/%E5%B0%81%E5%8F%B7.png)
 
 2月9日，部分用户开始向一些在哔哩哔哩投放广告的品牌进行投诉，要求其终止与B站的合作。
 
@@ -45,7 +49,9 @@ lexburner.rip 存在
 2月10日下午，B站发布公告称，B站不会不尊重任何用户
 
 <details><summary>公告</summary>
-![image](uploads/7aa58357663c3ff4a27028d8cb4088f4/image.png)
+
+![image](https://github.com/gensokyoindustry/NEWS/blob/main/%E5%B0%8A%E9%87%8D.jpeg)
+
 </details>
 
 
