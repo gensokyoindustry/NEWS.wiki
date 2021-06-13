@@ -92,8 +92,10 @@ lexburner.rip 存在
 2月11日 ， LetITFly News 转发了 博文 [227 之后是 210：他们依然没有改变](https://log.ctlee61.com/2021/02/227-210.html)
 
 
+## 谁举报了无职转生？
 
-
-有网友认为番剧下架是由于动画引起了女性观众反感，因此是女权斗士举报导致了动漫下架。 [文章](https://www.163.com/dy/article/G2NSECB40526OU3D.html)
+有网友认为番剧下架是由于动画内容引起了女性观众反感，因此是女权斗士举报导致了动漫下架。 [文章](https://www.163.com/dy/article/G2NSECB40526OU3D.html)
 
 但是微博女权斗士“仙子飞升失败bot”发[微博](http://weibointl.api.weibo.com/share/202284394.html?weibo_id=4602250049880229)辟谣，表示女权博主近期并未关注此事，实属lex黑粉自己举报无职转生后甩锅.
+
+另外，有一段[录像](https://github.com/gensokyoindustry/NEWS/blob/main/%E6%97%A0%E8%81%8C%E8%BD%AC%E7%94%9F%E7%B2%89%E4%B8%9D%E4%B8%BE%E6%8A%A5%E6%97%A0%E8%81%8C%E8%BD%AC%E7%94%9F.mp4) 也显示了 lex黑粉对无职转生的举报
