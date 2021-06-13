@@ -77,16 +77,8 @@
 </details>
 
 
-10日，多家企业宣布，即日起，将终止与B站的所有合作
-拜年纪赞助商仅剩 招商银行
 
-2月10日下午，B站发布公告称，B站不会不尊重任何用户
 
-<details><summary>公告</summary>
-
-![image](https://github.com/gensokyoindustry/NEWS/blob/main/%E5%B0%8A%E9%87%8D.jpeg)
-
-</details>
 
 
 
