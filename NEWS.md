@@ -59,7 +59,7 @@
 
 
 
-2月10日 09:27:05 lexburner.rip 放出公告
+2月10日 09:27:05 GMT 时间 lexburner.rip 放出公告
 
 <details><summary>女权来举报</summary>
 
@@ -67,7 +67,7 @@
 
 </details>
 
-2月10日 15:44:14  lexburner.rip 关停，<sup> [存档](http://web.archive.org/web/20210210154414/https://lexburner.rip/) </sup>
+2月10日 15:44:14 GMT 时间 lexburner.rip 关停，<sup> [存档](http://web.archive.org/web/20210210154414/https://lexburner.rip/) </sup>
 
 
 <details><summary>关停</summary>
