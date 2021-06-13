@@ -44,7 +44,7 @@
 
 </details>
 
-2月9日，部分用户开始向一些在哔哩哔哩投放广告的品牌进行投诉，要求其终止与B站的合作。
+
 
 2月9日，
 lexburner.rip 存在
@@ -57,7 +57,7 @@ lexburner.rip 存在
 
 2021-02-09 09:13 反二次元吧[宣布完胜](https://tieba.baidu.com/p/7222817444)
 
-2月10日 06:09 仙子飞升失败bot 发布[微博](https://weibo.com/7472021279/K1el1t5iE?type=comment#_rnd1623298584199)，对共产共妻广告进行谴责。
+
 
 2月10日 09:27:05 lexburner.rip 放出公告
 
