@@ -46,8 +46,8 @@
 
 
 
-2月9日，
-lexburner.rip 存在
+2月9日  20:48 ， 怎么回事呢 在 反二次元吧 [发帖](https://tieba.baidu.com/p/7223492348) 
+此时 lexburner.rip 存在
 
 <details><summary>较早的截图</summary>
 
