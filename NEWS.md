@@ -8,6 +8,14 @@
 
 2月3日，LexBurner在直播中回怼SC
 
+后来又发微博回怼,但这个微博后来又删了
+
+<details><summary>删掉的微博</summary>
+
+![](https://github.com/gensokyoindustry/NEWS/blob/main/lex%E5%88%A0%E6%8E%89%E7%9A%84%E5%BE%AE%E5%8D%9A.png)
+
+</details>
+
 2月4日，无职转生作者回复 [LexBurner](https://twitter.com/magote_rihujin/status/1357261783443013638)
 
 2月5日，LexBurner对其言论公开致歉
